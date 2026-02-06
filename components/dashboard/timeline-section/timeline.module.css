@@ -1,0 +1,21 @@
+/* Base timeline line */
+.ant-timeline::before {
+  background: #e5e7eb; /* gray */
+  width: 4px;
+}
+
+/* Filled part */
+.timelinefilled .ant-timeline-item-tail {
+  border-left: 4px solid #52c41a; /* green */
+}
+
+/* Empty part */
+.timelineempty .ant-timeline-item-tail {
+  border-left: 4px solid #e5e7eb;
+}
+
+/* Make dots match */
+.timelinefilled .ant-timeline-item-head {
+  border-color: #52c41a;
+  background: #52c41a;
+}
